@@ -5,7 +5,7 @@ If you want more details, use "Attributes Grand Degustation". This version is ke
 [Recipe code](https://github.com/medialab/graph-recipes/blob/master/app/recipes/attributes.js)
 
 ### Settings
-```downloadCSV```: set to true to download the CSV tables of node attributes and edge attributes.
+* ```downloadCSV``` Set to true to download the CSV tables of node attributes and edge attributes.
 
 ### What it looks like on the demo network
 ![](https://github.com/medialab/graph-recipes/blob/master/app/assets/doc/attributestapas.png?raw=true)
