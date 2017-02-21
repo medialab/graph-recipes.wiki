@@ -16,8 +16,6 @@ Demo network with ```settings.cluster_attribute = "Category"```:
 
 ![](https://github.com/medialab/graph-recipes/blob/master/app/assets/doc/fuzzyclusters_category.png?raw=true)
 
-Can be raised for a higher definition image.
-
 #### ```cluster_contour```
 
 Set to true for a line around highlighted areas. Set to false for a blurry highlight.
