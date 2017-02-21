@@ -1,6 +1,16 @@
-# What is it?
-
-"Graph Recipes" is an environment to apply JS scripts to your network. The scripts are called "recipes" and your network must be in the GEXF format (usually used by the Gephi software). Upload your network, chose a ready-made recipe or copy-paste one from any external source, tune it if you want, and apply it.
+# What is Graph Recipes?
+It is an online environment to apply JS scripts to a network. The result can be many things like an image, text or structured information, or data like node attributes. The scripts are called "recipes" and your network must be in the GEXF format (usually used by the Gephi software). Upload your network, chose a ready-made recipe or copy-paste one from any external source, tune it if you want, and apply it.
 
 The tool is purely client-side, no data is uploaded to a server. You can pull and install it with a simple ```npm install```.
 
+# Recipes documentation
+* Attributes Tapas
+* Fuzzy Cluster Potatoes
+* Pixel Image Spaghetti Deluxe
+* Vector Image Spaghetti Deluxe
+* Voronoï Mushrooms
+* Cloud Soufflé
+* Heatmap Dessert
+
+# What it looks like
+![visual](https://github.com/medialab/graph-recipes/blob/master/app/assets/visual.png?raw=true)
