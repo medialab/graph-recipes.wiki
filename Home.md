@@ -5,7 +5,7 @@ The tool is purely client-side, no data is uploaded to a server. You can pull an
 
 # Recipes documentation
 * [Attributes Tapas](https://github.com/medialab/graph-recipes/wiki/Attributes-Tapas)
-* [Fuzzy Cluster Potatoes]()
+* [Fuzzy Cluster Potatoes](https://github.com/medialab/graph-recipes/wiki/Fuzzy-Cluster-Potatoes)
 * Pixel Image Spaghetti Deluxe
 * Vector Image Spaghetti Deluxe
 * Voronoï Mushrooms
