@@ -2,7 +2,7 @@ The Fuzzy Cluster Potatoes recipe renders a network and emphasizes high concentr
 
 [Recipe code](https://github.com/medialab/graph-recipes/blob/master/app/recipes/fuzzyclusters.js)
 
-### Main settings
+### Key settings
 
 #### ```cluster_attribute```
 
@@ -15,8 +15,6 @@ Demo network with ```settings.cluster_attribute = "Language"```:
 Demo network with ```settings.cluster_attribute = "Category"```:
 
 ![](https://github.com/medialab/graph-recipes/blob/master/app/assets/doc/fuzzyclusters_category.png?raw=true)
-
-#### ```width``` and ```height```
 
 Can be raised for a higher definition image.
 
