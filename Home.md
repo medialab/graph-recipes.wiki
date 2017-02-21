@@ -4,8 +4,8 @@ It is an online environment to apply JS scripts to a network. The result can be 
 The tool is purely client-side, no data is uploaded to a server. You can pull and install it with a simple ```npm install```.
 
 # Recipes documentation
-* Attributes Tapas
-* Fuzzy Cluster Potatoes
+* [Attributes Tapas](https://github.com/medialab/graph-recipes/wiki/Attributes-Tapas)
+* [Fuzzy Cluster Potatoes]()
 * Pixel Image Spaghetti Deluxe
 * Vector Image Spaghetti Deluxe
 * Voronoï Mushrooms
