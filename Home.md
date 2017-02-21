@@ -8,7 +8,7 @@ The tool is purely client-side, no data is uploaded to a server. You can pull an
 * [Fuzzy Cluster Potatoes](https://github.com/medialab/graph-recipes/wiki/Fuzzy-Cluster-Potatoes)
 * [Pixel Image Spaghetti Deluxe](https://github.com/medialab/graph-recipes/wiki/Pixel-Image-Spaghetti-Deluxe)
 * [Voronoï Mushrooms](https://github.com/medialab/graph-recipes/wiki/Vorono%C3%AF-Mushrooms)
-* Cloud Soufflé
+* [Cloud Soufflé](https://github.com/medialab/graph-recipes/wiki/Cloud-Souffl%C3%A9)
 * Heatmap Dessert
 
 
