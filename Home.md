@@ -12,5 +12,7 @@ The tool is purely client-side, no data is uploaded to a server. You can pull an
 * Cloud Soufflé
 * Heatmap Dessert
 
-# What it looks like
+
+***
+
 ![visual](https://github.com/medialab/graph-recipes/blob/master/app/assets/visual.png?raw=true)
